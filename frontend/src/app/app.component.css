@@ -1,0 +1,9 @@
+:host { display: block; min-height: 100vh; }
+.shell { min-height: 100vh; display: grid; place-items: center; padding: 2rem; background: radial-gradient(circle at 80% 15%, #f5c97a 0 12%, transparent 13%), linear-gradient(135deg, #f4f7fb, #d9e6f2); }
+.panel { width: min(100%, 580px); padding: clamp(2rem, 7vw, 5rem); color: #102a43; background: #fffdf8; border: 1px solid #d7e2ec; box-shadow: 16px 20px 0 #b9cde0; }
+.eyebrow { color: #b05d2a; font: 700 .75rem/1.2 monospace; letter-spacing: .12em; }
+h1 { margin: 1rem 0; font: 700 clamp(2.5rem, 8vw, 5rem)/.95 Georgia, serif; letter-spacing: 0; }
+.lede { max-width: 38rem; color: #486581; font: 1.05rem/1.6 system-ui, sans-serif; }
+button { margin-top: 1.5rem; padding: .9rem 1.1rem; color: #fff; background: #1f7a8c; border: 0; font: 700 1rem system-ui, sans-serif; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+.status { min-height: 1.5em; color: #486581; font: .9rem system-ui, sans-serif; }

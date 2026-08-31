@@ -1,0 +1,9 @@
+<main class="shell">
+  <section class="panel">
+    <p class="eyebrow">WEB PUSH / LOCAL</p>
+    <h1>Notificaciones directas.</h1>
+    <p class="lede">Activa este navegador para recibir mensajes incluso cuando esta pestaña ya no este abierta.</p>
+    <button type="button" [disabled]="busy" (click)="toggle()">{{ busy ? 'Procesando...' : (enabled ? 'Desactivar notificaciones' : 'Activar notificaciones') }}</button>
+    <p class="status" aria-live="polite">{{ message }}</p>
+  </section>
+</main>
